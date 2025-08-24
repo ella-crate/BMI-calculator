@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BMI Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <label for="height">Height (cm):</label>
+    <input type="number" id="height" oninput="updateHeightValue(this.value)">
+    <span id="height-value">0</span> cm
+
+    <br>
+
+    <label for="weight">Weight (kg):</label>
+    <input type="number" id="weight" oninput="updateWeightValue(this.value)">
+    <span id="weight-value">0</span> kg
+
+    <br>
+
+    <label for="age">Age:</label>
+    <input type="number" id="age">
+
+    <br>
+
+    <label>Gender:</label>
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female
+
+    <br>
+
+    <button onclick="calculateBMI()">Calculate BMI</button>
+
+    <p>Your BMI: <span id="bmi-result">-</span></p>
+    <p>Category: <span id="bmi-category">-</span></p>
+
+    <script src="script.js"></script> 
+
+</body>
+</html>
